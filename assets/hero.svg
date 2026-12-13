@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Pablo González — Ingeniería Informática</title>
+  <desc id="desc">Portada de portafolio con una ilustración animada de una bodega digital.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1222"/><stop offset="1" stop-color="#111d35"/></linearGradient>
+    <linearGradient id="accent" x2="1"><stop stop-color="#4be0bf"/><stop offset="1" stop-color="#7fb5ff"/></linearGradient>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#18324a"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M 28 0 L 0 0 0 28" fill="none" stroke="#8cc8ff" stroke-opacity=".055"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="24"/></filter>
+    <clipPath id="round"><rect width="1200" height="340" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .scan{animation:scan 3.6s ease-in-out infinite alternate;transform-origin:895px 170px}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    .pulse2{animation:pulse 2s ease-in-out 1s infinite}
+    @keyframes scan{from{transform:translateY(-68px)}to{transform:translateY(70px)}}
+    @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+  </style>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <ellipse cx="1030" cy="30" rx="230" ry="130" fill="#26b89f" opacity=".13" filter="url(#glow)"/>
+    <ellipse cx="60" cy="330" rx="250" ry="100" fill="#4569dd" opacity=".15" filter="url(#glow)"/>
+    <path d="M42 39h24" stroke="#4be0bf" stroke-width="3" stroke-linecap="round"/>
+    <text x="77" y="44" fill="#93d9cf" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">PORTAFOLIO / INGENIERÍA INFORMÁTICA</text>
+    <text x="42" y="124" fill="#f4f9ff" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="750">Pablo González</text>
+    <rect x="42" y="143" width="338" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="42" y="187" fill="#b9c9de" font-family="Segoe UI,Arial,sans-serif" font-size="21">Software, datos e inteligencia artificial</text>
+    <text x="42" y="224" fill="#92a9c3" font-family="Segoe UI,Arial,sans-serif" font-size="17">Construyo herramientas claras para problemas reales.</text>
+    <g font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">
+      <rect x="42" y="269" width="116" height="35" rx="17.5" fill="#143a43" stroke="#2a817e"/><text x="67" y="292" fill="#8af0d7">Software</text>
+      <rect x="169" y="269" width="94" height="35" rx="17.5" fill="#223454" stroke="#5579b7"/><text x="194" y="292" fill="#bdd4ff">Datos</text>
+      <rect x="274" y="269" width="70" height="35" rx="17.5" fill="#382e54" stroke="#7e65b4"/><text x="297" y="292" fill="#d9c7ff">IA</text>
+    </g>
+    <g transform="translate(773 42)">
+      <rect x="0" y="0" width="375" height="255" rx="19" fill="url(#panel)" stroke="#508a9d" stroke-opacity=".62"/>
+      <rect x="0" y="0" width="375" height="43" rx="19" fill="#1c3b4e"/>
+      <path d="M0 25v18h375V25" fill="#1c3b4e"/>
+      <circle cx="22" cy="21" r="5" fill="#f29080"/><circle cx="40" cy="21" r="5" fill="#e4c477"/><circle cx="58" cy="21" r="5" fill="#5fd8b8"/>
+      <text x="91" y="26" fill="#b8dbed" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1">BODEGA / SISTEMA</text>
+      <g fill="none" stroke="#68a7bd" stroke-opacity=".5" stroke-width="2">
+        <path d="M28 83h319M28 143h319M28 203h319"/>
+        <path d="M28 77v132M347 77v132"/>
+      </g>
+      <g fill="#3e7290" stroke="#79b9ce" stroke-width="1.5">
+        <rect x="52" y="95" width="53" height="41" rx="4"/><rect x="110" y="95" width="53" height="41" rx="4"/>
+        <rect x="210" y="95" width="53" height="41" rx="4"/><rect x="268" y="95" width="53" height="41" rx="4"/>
+        <rect x="52" y="155" width="53" height="41" rx="4"/><rect x="110" y="155" width="53" height="41" rx="4"/>
+        <rect x="210" y="155" width="53" height="41" rx="4"/><rect x="268" y="155" width="53" height="41" rx="4"/>
+      </g>
+      <g stroke="#b3d6e4" stroke-width="2" opacity=".7">
+        <path d="M61 101v25m5-25v25m9-25v25m7-25v25m10-25v25M220 161v25m7-25v25m6-25v25m9-25v25m10-25v25"/>
+      </g>
+      <g class="scan"><rect x="24" y="88" width="327" height="4" rx="2" fill="#5cffd2"/><rect x="24" y="83" width="327" height="13" fill="#5cffd2" opacity=".14"/></g>
+      <circle class="pulse" cx="327" cy="225" r="4" fill="#5cf0c7"/><circle class="pulse2" cx="341" cy="225" r="4" fill="#5cf0c7"/>
+      <text x="25" y="232" fill="#8ec7d7" font-family="Consolas,monospace" font-size="12">stock · movimientos · trazabilidad</text>
+    </g>
+  </g>
+</svg>
+
