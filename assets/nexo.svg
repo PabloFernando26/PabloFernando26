@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-labelledby="title desc">
+  <title id="title">Nexo Bodega</title><desc id="desc">Sistema de inventario con roles, códigos de barras, trazabilidad y paneles KPI.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102630"/><stop offset="1" stop-color="#123b43"/></linearGradient><linearGradient id="bar" x2="1"><stop stop-color="#52e9bd"/><stop offset="1" stop-color="#7fcaff"/></linearGradient></defs>
+  <rect width="1100" height="190" rx="20" fill="url(#bg)" stroke="#429784"/>
+  <rect x="28" y="28" width="9" height="134" rx="4.5" fill="url(#bar)"/>
+  <text x="61" y="65" fill="#83e8d0" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">PROYECTO PRINCIPAL · JAVASCRIPT</text>
+  <text x="61" y="111" fill="#f7fffd" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="750">Nexo Bodega</text>
+  <text x="61" y="144" fill="#b6d7d8" font-family="Segoe UI,Arial,sans-serif" font-size="18">Inventario · Roles · Escaneo · Trazabilidad · KPI</text>
+  <g transform="translate(810 35)" fill="none" stroke="#80d8c6" stroke-width="3">
+    <rect x="0" y="12" width="236" height="112" rx="12" fill="#173f48"/>
+    <path d="M22 45h189M22 77h189" stroke-opacity=".3"/>
+    <path d="M34 30v29m8-29v29m13-29v29m5-29v29m9-29v29m14-29v29m6-29v29m12-29v29m8-29v29m7-29v29" stroke="#a7f3dd"/>
+    <path d="M28 94h89" stroke="#56dcb9" stroke-width="8" stroke-linecap="round"/>
+    <path d="M28 109h146" stroke="#397a82" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="201" cy="100" r="16" fill="#2f957f" stroke="#6bf0c7"/>
+    <path d="M194 100l5 5 9-11" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+
