@@ -1,20 +1,86 @@
-# Hola, soy Pablo González 👋
+<p align="center">
+  <img src="./assets/hero.svg" alt="Pablo González, estudiante de Ingeniería Informática. Software, datos e inteligencia artificial." width="100%" />
+</p>
 
-Estudiante de Ingeniería Informática. Me interesa crear software que resuelva problemas concretos y aprender a construir aplicaciones claras, seguras y fáciles de usar. En este perfil comparto proyectos de desarrollo, análisis de datos e inteligencia artificial.
+<p align="center">
+  <a href="#proyectos">Proyectos</a> &nbsp;·&nbsp;
+  <a href="#en-pocas-palabras">Sobre mí</a> &nbsp;·&nbsp;
+  <a href="#herramientas">Tecnologías</a>
+</p>
 
-## Proyectos destacados
+## En pocas palabras
 
-| Proyecto | Qué hace | Tecnologías |
-| --- | --- | --- |
-| [Nexo Bodega](https://github.com/PabloFernando26/nexo-bodega) | Gestiona productos, entradas, salidas y ubicaciones con códigos de barras, roles, trazabilidad y paneles KPI. | JavaScript, Node.js, SQLite |
-| [Algoritmos](https://github.com/PabloFernando26/Algoritmos) | Dashboard de escritorio que simula y visualiza casos de uso de algoritmos de IA en distintas industrias. | Python, CustomTkinter, Pandas, Matplotlib |
-| [FrutIA](https://github.com/PabloFernando26/FrutIA) | Proyecto de reconocimiento de frutas mediante inteligencia artificial. | Python |
+Soy estudiante de **Ingeniería Informática**. Me gusta construir aplicaciones que resuelvan problemas concretos, con atención a los datos, la experiencia de uso y la trazabilidad. Aquí comparto lo que voy creando y aprendiendo.
 
-## Lo que estoy practicando
+## Proyectos
 
-- Desarrollo de aplicaciones web y APIs con reglas de negocio verificables.
-- Modelado de datos, control de acceso y trazabilidad de operaciones.
-- Análisis y visualización de datos con Python.
-- Pruebas automatizadas y documentación para que otros puedan ejecutar mis proyectos.
+<a href="https://github.com/PabloFernando26/nexo-bodega">
+  <img src="./assets/nexo.svg" alt="Abrir Nexo Bodega: inventario con roles, escaneo, trazabilidad y KPI" width="100%" />
+</a>
 
-Puedes empezar por [Nexo Bodega](https://github.com/PabloFernando26/nexo-bodega), mi proyecto de gestión de inventario. El README explica cómo ejecutarlo y cuáles son sus límites actuales.
+Sistema de gestión de bodega con productos, ubicaciones, entradas y salidas. Permite registrar cantidades tras escanear un código de barras y consultar quién realizó cada movimiento. Incluye paneles KPI y pruebas automatizadas.
+
+[Ver repositorio](https://github.com/PabloFernando26/nexo-bodega) · [Leer documentación](https://github.com/PabloFernando26/nexo-bodega#readme) · ![Pruebas de Nexo Bodega](https://github.com/PabloFernando26/nexo-bodega/actions/workflows/ci.yml/badge.svg)
+
+<details>
+  <summary><strong>Explorar funciones de Nexo Bodega</strong></summary>
+
+  - Roles de administrador, jefe de bodega y trabajador.
+  - Registro de entradas, salidas y ajustes con historial de movimientos.
+  - Identificación de productos por código de barras.
+  - Trazabilidad por usuario, producto, fecha y tipo de operación.
+  - Indicadores de inventario y alertas para apoyar decisiones.
+
+  **Tecnologías:** JavaScript, Node.js y SQLite.
+</details>
+
+<br />
+
+<a href="https://github.com/PabloFernando26/Algoritmos">
+  <img src="./assets/algoritmos.svg" alt="Abrir Algoritmos: dashboard de nueve escenarios con datos sintéticos" width="100%" />
+</a>
+
+Dashboard de escritorio para generar datos sintéticos, explorar nueve escenarios de análisis y visualizar sus resultados. Permite exportar los datos a CSV. Es una demostración educativa con reglas simuladas.
+
+[Ver repositorio](https://github.com/PabloFernando26/Algoritmos) · [Cómo ejecutarlo](https://github.com/PabloFernando26/Algoritmos#ejecutar)
+
+<details>
+  <summary><strong>Explorar escenarios de Algoritmos</strong></summary>
+
+  Incluye ejemplos de ventas, salud, marketing, crédito, recursos humanos, fraude, spam, calidad y tráfico. Los resultados son simulaciones para aprender sobre interfaces y visualización; no son modelos validados para decisiones reales.
+
+  **Tecnologías:** Python, CustomTkinter, Pandas, NumPy y Matplotlib.
+</details>
+
+<br />
+
+<a href="https://github.com/PabloFernando26/FrutIA">
+  <img src="./assets/frutia.svg" alt="Abrir FrutIA: reconocimiento de alimentos en fotos y cámara web" width="100%" />
+</a>
+
+Aplicación de escritorio que detecta frutas y otros alimentos en imágenes y video de cámara web. El repositorio incluye una variante con un modelo entrenado y otra con YOLO-World.
+
+[Ver repositorio](https://github.com/PabloFernando26/FrutIA) · [Cómo ejecutarlo](https://github.com/PabloFernando26/FrutIA#ejecutar)
+
+<details>
+  <summary><strong>Explorar las dos variantes de FrutIA</strong></summary>
+
+  - `main.py` utiliza el modelo `best.pt`.
+  - `frutiApp.py` utiliza `yolov8s-worldv2.pt` y permite ajustar la confianza de detección.
+
+  **Tecnologías:** Python, CustomTkinter, OpenCV, Pillow y Ultralytics YOLO.
+</details>
+
+## Herramientas
+
+| Área | Herramientas que uso en estos proyectos |
+| --- | --- |
+| Aplicaciones y datos | JavaScript, Node.js, SQLite |
+| Análisis y visualización | Python, Pandas, NumPy, Matplotlib |
+| Visión por computador | OpenCV, Pillow, Ultralytics YOLO |
+| Prácticas de desarrollo | Git, GitHub Actions, pruebas automatizadas |
+
+<p align="center">
+  <sub>Gracias por visitar mi perfil. Si quieres empezar por un proyecto, explora <a href="https://github.com/PabloFernando26/nexo-bodega">Nexo Bodega</a>.</sub>
+</p>
+
