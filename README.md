@@ -9,7 +9,6 @@ Estudiante de Ingeniería Informática. Me interesa crear software que resuelva 
 | [Nexo Bodega](https://github.com/PabloFernando26/nexo-bodega) | Gestiona productos, entradas, salidas y ubicaciones con códigos de barras, roles, trazabilidad y paneles KPI. | JavaScript, Node.js, SQLite |
 | [Algoritmos](https://github.com/PabloFernando26/Algoritmos) | Dashboard de escritorio que simula y visualiza casos de uso de algoritmos de IA en distintas industrias. | Python, CustomTkinter, Pandas, Matplotlib |
 | [FrutIA](https://github.com/PabloFernando26/FrutIA) | Proyecto de reconocimiento de frutas mediante inteligencia artificial. | Python |
-| [EV3-IA](https://github.com/PabloFernando26/EV3-IA) | Proyecto académico de creación y entrenamiento de IA. | Python |
 
 ## Lo que estoy practicando
 
