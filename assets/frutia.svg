@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-labelledby="title desc">
+  <title id="title">FrutIA</title><desc id="desc">Detección de frutas y alimentos en fotografías y cámara web con Python y YOLO.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#352035"/><stop offset="1" stop-color="#523443"/></linearGradient><linearGradient id="bar" x2="1"><stop stop-color="#ffb77a"/><stop offset="1" stop-color="#ff8296"/></linearGradient></defs>
+  <rect width="1100" height="190" rx="20" fill="url(#bg)" stroke="#a56b78"/>
+  <rect x="28" y="28" width="9" height="134" rx="4.5" fill="url(#bar)"/>
+  <text x="61" y="65" fill="#ffc8ab" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">VISIÓN POR COMPUTADOR · PYTHON</text>
+  <text x="61" y="111" fill="#fff7f7" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="750">FrutIA</text>
+  <text x="61" y="144" fill="#efd0d5" font-family="Segoe UI,Arial,sans-serif" font-size="18">Reconocimiento visual · Fotos · Cámara web · YOLO</text>
+  <g transform="translate(812 21)">
+    <rect x="0" y="0" width="235" height="145" rx="12" fill="#563b4a" stroke="#bb8593" stroke-width="2"/>
+    <circle cx="80" cy="78" r="38" fill="#f18d72"/><path d="M76 44q4-19 22-18" fill="none" stroke="#91c37d" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="163" cy="84" r="32" fill="#f6c778"/><path d="M163 53q-2-16 10-19" fill="none" stroke="#a0cb81" stroke-width="7" stroke-linecap="round"/>
+    <path d="M28 33h16m-16 0v16m107-16h16m0 0v16M28 124h16m-16 0v-16m107 16h16m0 0v-16" stroke="#ffdbba" stroke-width="3" stroke-linecap="round"/>
+    <path d="M128 49h13m-13 0v13m75-13h-13m13 0v13m-75 70h13m-13 0v-13m75 13h-13m13 0v-13" stroke="#ffdbba" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>
+
