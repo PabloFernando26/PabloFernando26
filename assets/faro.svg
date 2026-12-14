@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190" role="img" aria-labelledby="title desc">
+  <title id="title">Faro PPU</title><desc id="desc">Diseño de vigilancia vehicular con patentes chilenas, seguridad y revisión humana.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d2030"/><stop offset="1" stop-color="#174243"/></linearGradient>
+    <linearGradient id="accent" x2="1"><stop stop-color="#57e7c2"/><stop offset="1" stop-color="#91bcec"/></linearGradient>
+  </defs>
+  <rect width="1100" height="190" rx="20" fill="url(#bg)" stroke="#477b79"/>
+  <rect x="28" y="28" width="9" height="134" rx="4.5" fill="url(#accent)"/>
+  <text x="61" y="65" fill="#9af0d8" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">VISIÓN OPERATIVA · DISEÑO DE SISTEMAS</text>
+  <text x="61" y="111" fill="#f1fbf8" font-family="Segoe UI,Arial,sans-serif" font-size="39" font-weight="750">Faro PPU</text>
+  <text x="61" y="144" fill="#b8d9d6" font-family="Segoe UI,Arial,sans-serif" font-size="18">Patentes chilenas · Trazabilidad · Privacidad · Revisión humana</text>
+  <g transform="translate(812 22)">
+    <rect width="235" height="145" rx="12" fill="#173341" stroke="#57988e" stroke-width="2"/>
+    <path d="M20 29h25m-25 0v23m190-23h-25m25 0v23M20 117h25m-25 0V94m190 23h-25m25 0V94" fill="none" stroke="#57e7c2" stroke-width="3" stroke-linecap="round"/>
+    <path d="M42 87l22-28h108l21 28" fill="none" stroke="#91bcec" stroke-width="4"/>
+    <rect x="38" y="87" width="160" height="31" rx="6" fill="#355668" stroke="#91bcec" stroke-width="2"/>
+    <rect x="91" y="93" width="55" height="18" rx="3" fill="#e8f0e8"/>
+    <circle cx="57" cy="119" r="12" fill="#112a35" stroke="#91bcec" stroke-width="3"/>
+    <circle cx="177" cy="119" r="12" fill="#112a35" stroke="#91bcec" stroke-width="3"/>
+    <circle cx="118" cy="102" r="4" fill="#2b4e54"/><circle cx="131" cy="102" r="4" fill="#2b4e54"/>
+  </g>
+</svg>
