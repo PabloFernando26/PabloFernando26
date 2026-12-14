@@ -55,6 +55,29 @@ Diseño de un sistema de vigilancia vehicular y lectura de patentes chilenas par
   **Tecnologías del prototipo:** HTML, CSS y JavaScript. **Diseño de datos:** PostgreSQL y OpenAPI.
 </details>
 
+<br />
+
+<a href="https://github.com/PabloFernando26/brujula-academica">
+  <img src="./assets/brujula.svg" alt="Abrir Brújula Académica: agenda web con horarios, entregas y plan de estudio explicable" width="100%" />
+</a>
+
+Agenda académica local para organizar cursos, detectar choques de clases y planificar bloques de estudio según fechas límite y disponibilidad. Incluye respaldos JSON, exportación de calendario y uso sin conexión tras la primera carga.
+
+[Ver repositorio](https://github.com/PabloFernando26/brujula-academica) · [Abrir aplicación](https://pablofernando26.github.io/brujula-academica/) · ![Pruebas de Brújula Académica](https://github.com/PabloFernando26/brujula-academica/actions/workflows/ci.yml/badge.svg)
+
+<details>
+  <summary><strong>Explorar Brújula Académica</strong></summary>
+
+  - Cursos, clases semanales y alertas de superposición.
+  - Entregas con prioridad, fechas límite y estimación de estudio.
+  - Planificador determinista que explica qué trabajo no cabe antes de la fecha.
+  - Datos locales, respaldo JSON validado y calendario ICS.
+
+  **Tecnologías:** HTML, CSS y JavaScript; PWA, GitHub Actions y pruebas unitarias sin dependencias.
+</details>
+
+<br />
+
 <a href="https://github.com/PabloFernando26/Algoritmos">
   <img src="./assets/algoritmos.svg" alt="Abrir Algoritmos: dashboard de nueve escenarios con datos sintéticos" width="100%" />
 </a>
@@ -102,4 +125,3 @@ Aplicación de escritorio que detecta frutas y otros alimentos en imágenes y vi
 <p align="center">
   <sub>Gracias por visitar mi perfil. Si quieres empezar por un proyecto, explora <a href="https://github.com/PabloFernando26/nexo-bodega">Nexo Bodega</a>.</sub>
 </p>
-
