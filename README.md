@@ -36,6 +36,25 @@ Sistema de gestión de bodega con productos, ubicaciones, entradas y salidas. Pe
 
 <br />
 
+<a href="https://github.com/PabloFernando26/faro-ppu">
+  <img src="./assets/faro.svg" alt="Abrir Faro PPU: diseño de vigilancia vehicular con patentes chilenas, privacidad y revisión humana" width="100%" />
+</a>
+
+Diseño de un sistema de vigilancia vehicular y lectura de patentes chilenas para accesos privados. Incluye investigación, requisitos, arquitectura, seguridad, privacidad, contrato API, esquema de datos y una demo interactiva con datos sintéticos. **Aún no conecta cámaras ni ejecuta OCR real.**
+
+[Ver repositorio](https://github.com/PabloFernando26/faro-ppu) · [Abrir demo](https://pablofernando26.github.io/faro-ppu/) · [Ver arquitectura](https://github.com/PabloFernando26/faro-ppu/blob/main/docs/02-arquitectura.md)
+
+<details>
+  <summary><strong>Explorar el diseño de Faro PPU</strong></summary>
+
+  - Compatibilidad prevista mediante ONVIF/RTSP y adaptadores verificados por equipo.
+  - Revisión humana de lecturas dudosas y trazabilidad de consultas y decisiones.
+  - Indicadores de calidad por cámara, precisión y salud operativa.
+  - Controles propuestos con referencias ISO/IEC y OWASP, sin afirmar certificación.
+
+  **Tecnologías del prototipo:** HTML, CSS y JavaScript. **Diseño de datos:** PostgreSQL y OpenAPI.
+</details>
+
 <a href="https://github.com/PabloFernando26/Algoritmos">
   <img src="./assets/algoritmos.svg" alt="Abrir Algoritmos: dashboard de nueve escenarios con datos sintéticos" width="100%" />
 </a>
